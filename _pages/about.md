@@ -25,7 +25,7 @@ Preprints
 10. On the Calabi-Yau Conjectures for Minimal Hypersurfaces in Higher Dimensions (with Alexander McWeeney). [[pdf]](https://arxiv.org/abs/2602.16048).
 9. Continuous in time bubbling and Soliton Resolution for Non-negative Solutions of the Energy-Critical Heat Flow. [[pdf]](https://arxiv.org/abs/2512.18840).
 8. Entropic Selection Principle for Monge's Optimal Transport (with Promit Ghosal). [[pdf]](https://arxiv.org/abs/2502.16370).
-7. Free Energy Minimizers With Radial Densities: Classification And Quantitative Stability (with Lauro Silini). [[pdf]](https://arxiv.org/abs/2412.03997).
+7. Free Energy Minimizers With Radial Densities: Classification And Quantitative Stability (with Lauro Silini), to appear in Journal of Functional Analysis. [[pdf]](https://arxiv.org/abs/2412.03997).
 6. Soliton resolution for the energy-critical nonlinear heat equation in the radial case, to appear in Analysis & PDE. [[pdf]](https://arxiv.org/abs/2405.06005).
 5. Stability of Wu's logarithmic Sobolev inequality via the Poisson-Föllmer process (with Pablo López-Rivera and Yair Shenfeld), to appear in Electronic Communications in Probability. [[pdf]](https://arxiv.org/pdf/2410.06117).
 4. Concavity for elliptic and parabolic equations in locally symmetric spaces with nonnegative curvature (with Michael Law), to appear in Calc. Var. Partial Differential Equations. [[pdf]](https://arxiv.org/abs/2403.16783).
